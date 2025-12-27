@@ -167,8 +167,8 @@ public class DeleteCustomer extends JFrame implements ActionListener {
 
                 runDelete(c, "customer", errors);
                 runDelete(c, "account", errors);
-               // runDelete(c, "bookHotel", errors);
-              //  runDelete(c, "bookPackage", errors);
+                runDelete(c, "bookHotel", errors);
+                runDelete(c, "bookPackage", errors);
 
                 if (errors.length() == 0) {
                     JOptionPane.showMessageDialog(this, "Customer Details Deleted Successfully");
